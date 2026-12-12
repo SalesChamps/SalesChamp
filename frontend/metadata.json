@@ -1,0 +1,6 @@
+{
+  "name": "RUBRIC Agentic OS — RoboNuggets",
+  "description": "Agentic command center for the RoboNuggets community featuring real-time orbital workflow visualization and collaborative human-in-the-loop feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
